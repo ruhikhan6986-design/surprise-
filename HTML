@@ -1,0 +1,163 @@
+‎<!DOCTYPE html>
+‎<html lang="en">
+‎<head>
+‎<meta charset="UTF-8">
+‎<title>Happy Birthday My Rasmali 💕</title>
+‎
+‎<style>
+‎body{
+‎    margin:0;
+‎    padding:0;
+‎    height:100vh;
+‎    background: linear-gradient(120deg, #ff9a9e, #fad0c4, #fbc2eb, #a18cd1);
+‎    background-size: 300% 300%;
+‎    animation: bgMove 10s ease infinite;
+‎    display:flex;
+‎    align-items:center;
+‎    justify-content:center;
+‎    font-family: 'Comic Sans MS', cursive, sans-serif;
+‎    overflow:hidden;
+‎}
+‎
+‎@keyframes bgMove{
+‎    0%{background-position:0% 50%}
+‎    50%{background-position:100% 50%}
+‎    100%{background-position:0% 50%}
+‎}
+‎
+‎.card{
+‎    background: rgba(255,255,255,0.25);
+‎    backdrop-filter: blur(12px);
+‎    padding:45px 35px;
+‎    border-radius:30px;
+‎    text-align:center;
+‎    box-shadow: 0 0 50px rgba(255,0,150,0.5);
+‎    animation: glow 2s infinite alternate;
+‎    max-width:90%;
+‎    z-index:2;
+‎}
+‎
+‎@keyframes glow{
+‎    from{box-shadow:0 0 25px rgba(255,0,150,0.4);}
+‎    to{box-shadow:0 0 60px rgba(255,0,200,0.8);}
+‎}
+‎
+‎h1{
+‎    color:#ff0066;
+‎    font-size:38px;
+‎    margin-bottom:10px;
+‎}
+‎
+‎.teddy{
+‎    font-size:75px;
+‎    margin:10px 0;
+‎    animation: bounce 1.5s infinite;
+‎}
+‎
+‎@keyframes bounce{
+‎    0%,100%{transform:translateY(0);}
+‎    50%{transform:translateY(-15px);}
+‎}
+‎
+‎p{
+‎    font-size:20px;
+‎    color:#222;
+‎    line-height:1.7;
+‎}
+‎
+‎.love-line{
+‎    margin-top:15px;
+‎    font-size:18px;
+‎    color:#ff0066;
+‎    font-weight:bold;
+‎}
+‎
+‎.footer{
+‎    margin-top:15px;
+‎    font-size:18px;
+‎    color:#b30059;
+‎    font-weight:bold;
+‎}
+‎
+‎/* Floating Hearts */
+‎.hearts{
+‎    position:absolute;
+‎    width:100%;
+‎    height:100%;
+‎    overflow:hidden;
+‎    pointer-events:none;
+‎    z-index:1;
+‎}
+‎
+‎.heart{
+‎    position:absolute;
+‎    bottom:-20px;
+‎    font-size:20px;
+‎    animation: floatUp 6s linear infinite;
+‎    opacity:0.8;
+‎}
+‎
+‎@keyframes floatUp{
+‎    0%{transform:translateY(0) scale(1); opacity:0;}
+‎    10%{opacity:1;}
+‎    100%{transform:translateY(-110vh) scale(1.5); opacity:0;}
+‎}
+‎</style>
+‎</head>
+‎
+‎<body>
+‎
+‎<div class="hearts" id="hearts"></div>
+‎
+‎<div class="card">
+‎    <h1>🎉 Happy Birthday to my Rasmali 💖 🎂</h1>
+‎
+‎    <div class="teddy">🧸🐻💝</div>
+‎
+‎    <p>
+‎        May Allah bless you always 🤲✨ <br>
+‎        May Allah give you success in your life 🌙🌟 <br>
+‎        May your every dream come true 💫 <br><br>
+‎
+‎        Happy Birthday my Chndaa 🥹💕 <br>
+‎        You are my happiness, my peace, my smile 😍💖 <br>
+‎        My heart feels safe with you 💘✨
+‎    </p>
+‎
+‎    <div class="love-line">
+‎        Forever yours 💞 | Always mine 💍 | Endless love ♾️❤️
+‎    </div>
+‎
+‎    <div class="footer">
+‎        With all my love 💖🥰 <br>
+‎        — From your forever person 💘
+‎    </div>
+‎</div>
+‎
+‎<script>
+‎const heartsContainer = document.getElementById("hearts");
+‎
+‎function createHeart(){
+‎    const heart = document.createElement("div");
+‎    heart.classList.add("heart");
+‎
+‎    const emojis = ["💖","💕","💘","❤️","💗","💞","🥰","😍"];
+‎    heart.innerHTML = emojis[Math.floor(Math.random()*emojis.length)];
+‎
+‎    heart.style.left = Math.random()*100 + "vw";
+‎    heart.style.fontSize = (15 + Math.random()*25) + "px";
+‎    heart.style.animationDuration = (4 + Math.random()*4) + "s";
+‎
+‎    heartsContainer.appendChild(heart);
+‎
+‎    setTimeout(()=>{
+‎        heart.remove();
+‎    },8000);
+‎}
+‎
+‎setInterval(createHeart, 250);
+‎</script>
+‎
+‎</body>
+‎</html>
+‎
